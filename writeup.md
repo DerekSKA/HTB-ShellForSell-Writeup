@@ -4,7 +4,7 @@
 
 **Autor:** Kevin Apablaza
 
-**Fecha:** 4 de diciembre de 2026
+**Fecha:** 12 de diciembre de 2026
 
 **Escenario:** servidor interno `admsrv01` de Alliance Systems presuntamente comprometido. Se entrega un triage de UAC (`uac-admsrv01.tar.gz`).
 **Hora de referencia:** todas las horas están en **UTC** (+0000), tal como aparecen en los logs.
